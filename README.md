@@ -1,5 +1,7 @@
 # Incus Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 Provisions Kubernetes nodes as Incus (LXD) instances via the Incus REST API — system containers by default, or VMs when the image alias is a VM image.
 
 The deploy form's **template** is the image alias (e.g. `images:ubuntu/24.04/cloud`). CPU/RAM map to `limits.cpu`/`limits.memory`; networks map to NIC devices; disks map to root/extra disk devices on a storage pool.
@@ -62,3 +64,16 @@ Per-node fields: `network` (per-NIC bridge override) and `storage` (per-disk poo
 ## Build & install
 
 Built by `cmd/tools/buildplugins` into `plugins/drydocks/<os>/<arch>/incus.hdp` (+ this README as `incus.md`) like every plugin, or upload the binary in the Drydocks view / `harbormaster drydock install`. Note the plugin process must be able to reach the Incus API (socket permissions / network route).
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
